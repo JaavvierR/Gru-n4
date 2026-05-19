@@ -1,0 +1,6 @@
+flet
+supabase
+reportlab
+openpyxl
+matplotlib
+python-dotenv
